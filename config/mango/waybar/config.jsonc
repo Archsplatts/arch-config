@@ -1,17 +1,9 @@
 {
-	"include": [
-		"$HOME/.config/mango/waybar/modules/mango-window.jsonc",
-		"$HOME/.config/mango/waybar/modules/workspaces.jsonc",
-		"$HOME/.config/mango/waybar/modules/custom-updates.jsonc",
-		"$HOME/.config/mango/waybar/modules/tray.jsonc",
-		"$HOME/.config/mango/waybar/modules/pulseaudio.jsonc",
-		"$HOME/.config/mango/waybar/modules/network.jsonc",
-		"$HOME/.config/mango/waybar/modules/clock.jsonc"
-	],
+	"include": ["$HOME/.config/mango/waybar/modules/*.jsonc"],
 
 	"layer": "top",
 	"position": "bottom",
-	"height": 32,
+	"height": 36,
 	"spacing": 0,
 	"reload_style_on_change": true,
 	
