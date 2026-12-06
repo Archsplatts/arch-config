@@ -11,6 +11,7 @@
 }
 
 configuration {
+    click-to-exit: false;
     display-drun: " Apps";
     drun-display-format: "{name}";
     hover-select: true;
