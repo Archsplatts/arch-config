@@ -2,13 +2,16 @@
 
 * {
     font-family: UbuntuMono Nerd Font, Font Awesome;
-    font-size: 16px;
     font-weight: 600;
     min-height: 0;
 }
 
 window#waybar {
     background: rgba(30,30,46,1);
+}
+
+#workspaces {
+	font-size: 18px;
 }
 
 #workspaces button {
@@ -81,6 +84,7 @@ window#waybar {
 }
 
 #pulseaudio {
+	colors: @teal;
 	font-size: 20px;
 	padding-left: 5px;
 	padding-right: 11px;
@@ -91,11 +95,15 @@ window#waybar {
 }
 
 #network {
+	color: @blue;
+	font-size: 18px;
 	padding-left: 6px;
 	padding-right: 4px;
 }
 
 #clock {
+	color: @subtext1;
+	font-size: 16px;
 	padding: 0 5px;
 }
 
@@ -113,14 +121,6 @@ tooltip label {
 
 label:focus {
     background: @mantle;
-}
-
-#workspaces,#clock,#custom-updates,#pulseaudio,#taskbar,#tray,#network {
-    background: transparent;
-}   
-
-#custom-updates.updated,#pulseaudio,#clock,#network {
-	color: @subtext1;	
 }
 
 #workspaces,#custom-updates,#pulseaudio,#clock,#network,#taskbar {
