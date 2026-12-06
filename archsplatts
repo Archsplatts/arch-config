@@ -166,7 +166,8 @@ UTILS_PKGS=(
 )
 
 sudo pacman -S --needed --noconfirm "${UTILS_PKGS[@]}"
-chsh -s /bin/zsh
+
+chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[6/9] Installation des thèmes & polices${NC}"
