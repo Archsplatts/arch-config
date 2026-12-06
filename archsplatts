@@ -229,6 +229,7 @@ sudo cp -r src/* /usr/share/icons/Papirus
 chmod u+x "$HOME/.scripts/papirus-folders"
 "$HOME/.scripts/papirus-folders" -C cat-mocha-blue
 
+cd "$HOME"
 rm -rf "$HOME/arch-config"
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
