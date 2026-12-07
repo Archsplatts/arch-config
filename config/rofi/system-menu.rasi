@@ -39,9 +39,7 @@ listview {
     spacing:  	14px;         
 }
 
-inputbar {
-    enabled: false;
-}   
+inputbar { enabled: false; }   
 
 element {
 	background-color:  	inherit;
