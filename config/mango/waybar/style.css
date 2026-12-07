@@ -4,6 +4,7 @@
     font-family: UbuntuMono Nerd Font, Font Awesome;
     font-weight: 600;
     min-height: 0;
+    padding: 0;
 }
 
 window#waybar {
@@ -21,11 +22,10 @@ window#waybar {
     margin: 4px 2px;
 	min-width: 18px;
     padding: 0 5px;
-    padding-right: 5px;
 }
 
 #workspaces button:nth-child(1).active {
-	color: @teal;
+	color: @maroon;
 }
 
 #workspaces button:nth-child(2).active {
@@ -36,17 +36,26 @@ window#waybar {
 	color: @blue;
 }
 
+#workspaces button:nth-child(4).active {
+	color: @yellow;
+}
+
 #workspaces button.urgent {
     background: transparent;
     color: @red;
 }
 
-#custom-updates {
-	padding: 0 5px;
+#window {
+	color: @subtext1;
+	font-size: 16px;
 }
 
-#custom-updates.has-updates {
-	color: @green;
+#custom-twitch.live {
+	color: @mauve;
+	font-size: 18px;
+	padding-left: 6px;
+	padding-right: 12px;
+	padding-top: 3px;
 }
 
 #tray {
@@ -84,10 +93,11 @@ window#waybar {
 }
 
 #pulseaudio {
-	colors: @teal;
+	color: @teal;
 	font-size: 20px;
-	padding-left: 5px;
-	padding-right: 11px;
+	padding-left: 6px;
+	padding-right: 12px;
+	padding-top: 2px;
 }
 
 #pulseaudio.muted {
@@ -99,6 +109,11 @@ window#waybar {
 	font-size: 18px;
 	padding-left: 6px;
 	padding-right: 4px;
+	padding-top: 2px;
+}
+
+#network.disconnected {
+	color: @red;
 }
 
 #clock {
@@ -111,6 +126,7 @@ tooltip {
     background: @base;
     border: 1px solid @surface1;
     border-radius: 6px;
+    font-size: 16px;
 }
 
 tooltip label {
@@ -123,6 +139,6 @@ label:focus {
     background: @mantle;
 }
 
-#workspaces,#custom-updates,#pulseaudio,#clock,#network,#taskbar {
+#workspaces,#tray,#custom-twitch,#pulseaudio,#clock,#network,#taskbar {
 	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
