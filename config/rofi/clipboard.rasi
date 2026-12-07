@@ -15,9 +15,7 @@ configuration {
     show-icons: true;
 }
 
-dmenu {
-    display-name: "Clipboard";
-}
+dmenu { display-name: "Clipboard"; }
 
 element {
     background-color: inherit;
@@ -73,9 +71,7 @@ message {
     margin: 12px 0 0;
 }
 
-prompt {
-    text-color: #cdd6f4;
-}
+prompt { text-color: #cdd6f4; }
 
 textbox {
     padding: 8px 24px;
