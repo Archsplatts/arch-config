@@ -55,9 +55,7 @@
 		{
 		    "type": "os",
 		    "key": "╭─󰣇 ", 
-		    "keyColor": "green",
-		    "format": "Arch"
-		    
+		    "keyColor": "green"
 		},
 		{
 		    "type": "kernel",
@@ -72,8 +70,7 @@
 		{
 		    "type": "terminal",
 		    "key": "├─ ",
-		    "keyColor": "green",
-		    "format": "Foot"
+		    "keyColor": "green"
 		},
 		{
 		    "type": "custom",
@@ -84,8 +81,7 @@
 		{
 		    "type": "wm",
 		    "key": "╰─ ",
-		    "keyColor": "green",
-		    "format": "Mango"
+		    "keyColor": "green"
 		},
 		{
 		 "type": "custom",
