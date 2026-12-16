@@ -1,2 +1,2 @@
 #!/bin/sh
-foot -e sh -c "/home/bloods/.scripts/maintenance; \$SHELL"   
+foot -e sh -c "/home/bloods/.scripts/maintenance; echo; echo 'Appuyer sur une touche pour quitter...';  read -sn1"   
