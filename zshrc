@@ -19,6 +19,8 @@ alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
 #   UTILS
 alias c="clear"
+alias cdc="yazi $HOME/.config/"
+alias cds="yazi $HOME/.scripts/"
 alias cdt="cd $HOME/Téléchargements"
 alias ff="fastfetch"
 alias fm="yazi"
