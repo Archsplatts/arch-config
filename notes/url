@@ -1,0 +1,11 @@
+# Fonds d'écran
+https://github.com/orangci/walls-catppuccin-mocha
+
+# Thème GTK Catppuccin mocha
+https://www.gnome-look.org/p/1996672
+
+# Catppuccin papirus icons
+git clone https://github.com/catppuccin/papirus-folders.git
+cd papirus-folders
+
+sudo cp -r src/* /usr/share/icons/Papirus 
