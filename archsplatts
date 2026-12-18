@@ -31,7 +31,7 @@ sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --s
 sudo pacman -Syyu
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[2/9] Installation des pilotes GPU${NC}"
+echo -e "${JAUNE}[2/9] Installation des pilotes GPU (AMD)${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
  AMD_PKGS=(
