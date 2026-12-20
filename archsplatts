@@ -30,30 +30,30 @@ sudo pacman -S --needed --noconfirm reflector
 sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --sort rate --save /etc/pacman.d/mirrorlist --verbose
 sudo pacman -Syyu
 
-PKGS_DEV=(
+DEV=(
     "bat" "btop" "dust" "eza" "micro" "vim"
     "starship" "zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
 )
 
-PKGS_MEDIA=(
-    "ffmpegthumbnailer" "flac" "lib32-flac" "mpv"
-    "gst-libav" "gst-plugins-bad" "gst-plugins-base"
-    "gst-plugins-good" "gst-plugins-ugly" "lollypop" "rhythmbox"
-)
-
-PKGS_WAYLAND=(
-    "hyprpicker" "mako" "mangowm" "swaybg" "swayidle" "swaylock"
-    "slurp" "grim" "wl-clip-persist" "wl-clipboard" "waybar"
-    "xdg-desktop-portal-gtk" "xdg-desktop-portal-wlr" "xorg-xwayland"
-)
-
-PKGS_GAMES=(
+GAMING=(
     "steam" "gamemode" "lib32-gamemode" "mangohud" "lib32-mangohud"
     "mesa" "lib32-mesa" "vulkan-icd-loader" "lib32-vulkan-icd-loader"
     "vulkan-radeon" "lib32-vulkan-radeon" "realtime-privileges"
 )
 
-PKGS_MISC=(
+MANGO=(
+    "hyprpicker" "mako" "mangowm" "swaybg" "swayidle" "swaylock"
+    "slurp" "grim" "wl-clip-persist" "wl-clipboard" "waybar"
+    "xdg-desktop-portal-gtk" "xdg-desktop-portal-wlr" "xorg-xwayland"
+)
+
+MEDIA=(
+    "ffmpegthumbnailer" "flac" "lib32-flac" "mpv"
+    "gst-libav" "gst-plugins-bad" "gst-plugins-base"
+    "gst-plugins-good" "gst-plugins-ugly" "lollypop" "rhythmbox"
+)
+
+MISC=(
     "arch-wiki-docs" "cliphist" "calcurse" "flameshot" "flatpak"
     "foot" "galculator" "gammastep" "jq" "meld" "mousepad"
     "nm-connection-editor" "nwg-look" "pacman-contrib" "pavucontrol"
@@ -69,8 +69,8 @@ PKGS_MISC=(
 )
 
 sudo pacman -S --needed --noconfirm \
-    "${PKGS_DEV[@]}" "${PKGS_MEDIA[@]}" "${PKGS_WAYLAND[@]}" \
-    "${PKGS_GAMES[@]}" "${PKGS_MISC[@]}"   
+    "${DEV[@]}" "${GAMING[@]}" "${MANGO[@]}" \
+    "${MEDIA[@]}" "${MISC[@]}"   
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
