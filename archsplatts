@@ -30,6 +30,10 @@ sudo pacman -S --needed --noconfirm reflector
 sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --sort rate --save /etc/pacman.d/mirrorlist --verbose
 sudo pacman -Syyu
 
+APPS=(
+    "discord" "gnome-disk-utility" "lollypop" "mousepad" "qbittorrent" 
+    "rhythmbox" "thunderbird" "zathura"  "zathura-pdf-mupdf"
+)
 
 GAMING=(
     "steam" "gamemode" "lib32-gamemode" "mangohud" "lib32-mangohud"
@@ -39,7 +43,7 @@ GAMING=(
 
 MANGO=(
     "cliphist" "flameshot" "foot" "gammastep" "grim" "hyprpicker" 
-    "mako" "mangowm" "rofi" "swaybg" "swayidle" "swaylock" 
+    "mako" "mangowm" "nm-connection-editor" "pavucontrol" "rofi" "swaybg" "swayidle" "swaylock" 
     "slurp" "thunar" "thunar-archive-plugin" "thunar-volman"  
     "wl-clip-persist" "wl-clipboard" "waybar" 
     "xdg-desktop-portal-gtk" "xdg-desktop-portal-wlr" "xorg-xwayland"
@@ -48,19 +52,17 @@ MANGO=(
 MEDIA=(
     "ffmpegthumbnailer" "flac" "lib32-flac" "mpv"
     "gst-libav" "gst-plugins-bad" "gst-plugins-base"
-    "gst-plugins-good" "gst-plugins-ugly" "lollypop" "rhythmbox"
+    "gst-plugins-good" "gst-plugins-ugly"
 )
 
 MISC=(
-    "arch-wiki-docs" "breeze-cursors" "galculator" "gnome-disk-utility" 
-    "gvfs" "gvfs-mtp" "jq" "man-db" "man-pages" "man-pages-fr" "meld" 
-    "mousepad" "nm-connection-editor" "nwg-look" "pacman-contrib" 
-    "papirus-icon-theme" "pavucontrol" "polkit" "polkit-gnome" 
-    "poppler" "qbittorrent" "qt6-wayland" "sddm" "sof-firmware" 
-    "thunderbird" "timeshift" "ttf-nerd-fonts-symbols" 
-    "ttf-nerd-fonts-symbols-common" "ttf-ubuntu-font-family" 
-    "ttf-ubuntu-mono-nerd" "tumbler" "ufw" "unzip" "wev" "wget" 
-    "xarchiver"  "zathura"  "zathura-pdf-mupdf" "zip"     
+    "arch-wiki-docs" "breeze-cursors" "galculator" "gvfs" "gvfs-mtp" 
+    "jq" "man-db" "man-pages" "man-pages-fr" "meld" "nwg-look" 
+    "pacman-contrib" "papirus-icon-theme" "polkit" "polkit-gnome" 
+    "poppler" "qt6-wayland" "sddm" "sof-firmware" "timeshift" 
+    "ttf-nerd-fonts-symbols" "ttf-nerd-fonts-symbols-common" 
+    "ttf-ubuntu-font-family" "ttf-ubuntu-mono-nerd" "tumbler" "ufw" 
+    "unzip" "wev" "wget" "xarchiver" "zip"     
 )
 
 TERM=(
@@ -70,7 +72,7 @@ TERM=(
 )
 
 sudo pacman -S --needed --noconfirm \
-    "${GAMING[@]}" "${MANGO[@]}" \
+    "${APPS[@]}" "${GAMING[@]}" "${MANGO[@]}" \
     "${MEDIA[@]}" "${MISC[@]}" "${TERM[@]}"  
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
