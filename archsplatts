@@ -65,7 +65,7 @@ MISC=(
 )
 
 TERM=(
-    "bat" "btop" "calcurse" "dust" "eza" "micro" "starship" 
+    "bat" "btop" "calcurse" "dust" "eza" "fastfetch" "micro" "starship" 
     "termdown" "trash-cli" "vim" "yazi" "zsh" "zsh-autosuggestions" 
     "zsh-syntax-highlighting"
 )
