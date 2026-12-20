@@ -32,7 +32,7 @@ sudo pacman -Syyu
 
 APPS=(
     "discord" "gnome-disk-utility" "lollypop" "mousepad" "qbittorrent" 
-    "rhythmbox" "thunderbird" "zathura"  "zathura-pdf-mupdf"
+    "rhythmbox" "thunderbird" "zathura" "zathura-pdf-mupdf"
 )
 
 GAMING=(
@@ -43,16 +43,15 @@ GAMING=(
 
 MANGO=(
     "cliphist" "flameshot" "foot" "gammastep" "grim" "hyprpicker" 
-    "mako" "mangowm" "nm-connection-editor" "pavucontrol" "rofi" "swaybg" "swayidle" "swaylock" 
-    "slurp" "thunar" "thunar-archive-plugin" "thunar-volman"  
-    "wl-clip-persist" "wl-clipboard" "waybar" 
+    "mako" "mangowm" "nm-connection-editor" "pavucontrol" "rofi" 
+    "swaybg" "swayidle" "swaylock" "slurp" "thunar" "thunar-archive-plugin" 
+    "thunar-volman"  "wl-clip-persist" "wl-clipboard" "waybar" 
     "xdg-desktop-portal-gtk" "xdg-desktop-portal-wlr" "xorg-xwayland"
 )
 
 MEDIA=(
-    "ffmpegthumbnailer" "flac" "lib32-flac" "mpv"
-    "gst-libav" "gst-plugins-bad" "gst-plugins-base"
-    "gst-plugins-good" "gst-plugins-ugly"
+    "ffmpegthumbnailer" "flac" "lib32-flac" "mpv" "gst-libav" "gst-plugins-bad" 
+    "gst-plugins-base" "gst-plugins-good" "gst-plugins-ugly"
 )
 
 MISC=(
