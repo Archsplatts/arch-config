@@ -31,14 +31,14 @@ sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --s
 sudo pacman -Syyu
 
 APPS=(
-    "discord" "gnome-disk-utility" "lollypop" "mousepad" "qbittorrent" 
-    "rhythmbox" "thunderbird" "zathura" "zathura-pdf-mupdf"
+    "discord" "gnome-disk-utility" "lollypop" "mousepad" "mpv" 
+    "qbittorrent" "rhythmbox" "thunderbird" "zathura" "zathura-pdf-mupdf"
 )
 
 GAMING=(
-    "steam" "gamemode" "lib32-gamemode" "mangohud" "lib32-mangohud"
-    "mesa" "lib32-mesa" "vulkan-icd-loader" "lib32-vulkan-icd-loader"
-    "vulkan-radeon" "lib32-vulkan-radeon" "realtime-privileges"
+    "gamemode" "lib32-gamemode" "lib32-mangohud" "lib32-mesa" 
+    "lib32-vulkan-icd-loader" "lib32-vulkan-radeon" "mangohud" "mesa" 
+    "steam" "vulkan-icd-loader" "vulkan-radeon"  
 )
 
 MANGO=(
@@ -50,18 +50,18 @@ MANGO=(
 )
 
 MEDIA=(
-    "ffmpegthumbnailer" "flac" "lib32-flac" "mpv" "gst-libav" "gst-plugins-bad" 
-    "gst-plugins-base" "gst-plugins-good" "gst-plugins-ugly"
+    "ffmpegthumbnailer" "flac" "lib32-flac" "gst-libav" "gst-plugins-bad" 
+    "gst-plugins-base" "gst-plugins-good" "gst-plugins-ugly" "realtime-privileges"
+    "sof-firmware"
 )
 
 MISC=(
     "arch-wiki-docs" "breeze-cursors" "galculator" "gvfs" "gvfs-mtp" 
     "jq" "man-db" "man-pages" "man-pages-fr" "meld" "nwg-look" 
     "pacman-contrib" "papirus-icon-theme" "polkit" "polkit-gnome" 
-    "poppler" "qt6-wayland" "sddm" "sof-firmware" "timeshift" 
-    "ttf-nerd-fonts-symbols" "ttf-nerd-fonts-symbols-common" 
-    "ttf-ubuntu-font-family" "ttf-ubuntu-mono-nerd" "tumbler" "ufw" 
-    "unzip" "wev" "wget" "xarchiver" "zip"     
+    "poppler" "qt6-wayland" "sddm"  "timeshift" "ttf-nerd-fonts-symbols" 
+    "ttf-nerd-fonts-symbols-common" "ttf-ubuntu-font-family" 
+    "ttf-ubuntu-mono-nerd" "tumbler" "ufw" "unzip" "wev" "wget" "xarchiver" "zip"     
 )
 
 TERM=(
