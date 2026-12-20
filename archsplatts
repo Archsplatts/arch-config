@@ -30,10 +30,6 @@ sudo pacman -S --needed --noconfirm reflector
 sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --sort rate --save /etc/pacman.d/mirrorlist --verbose
 sudo pacman -Syyu
 
-DEV=(
-    "bat" "btop" "dust" "eza" "micro" "vim"
-    "starship" "zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
-)
 
 GAMING=(
     "steam" "gamemode" "lib32-gamemode" "mangohud" "lib32-mangohud"
@@ -42,8 +38,10 @@ GAMING=(
 )
 
 MANGO=(
-    "hyprpicker" "mako" "mangowm" "swaybg" "swayidle" "swaylock"
-    "slurp" "grim" "wl-clip-persist" "wl-clipboard" "waybar"
+    "cliphist" "flameshot" "foot" "gammastep" "grim" "hyprpicker" 
+    "mako" "mangowm" "rofi" "swaybg" "swayidle" "swaylock" 
+    "slurp" "thunar" "thunar-archive-plugin" "thunar-volman"  
+    "wl-clip-persist" "wl-clipboard" "waybar" 
     "xdg-desktop-portal-gtk" "xdg-desktop-portal-wlr" "xorg-xwayland"
 )
 
@@ -54,23 +52,26 @@ MEDIA=(
 )
 
 MISC=(
-    "arch-wiki-docs" "cliphist" "calcurse" "flameshot" "flatpak"
-    "foot" "galculator" "gammastep" "jq" "meld" "mousepad"
-    "nm-connection-editor" "nwg-look" "pacman-contrib" "pavucontrol"
-    "polkit" "polkit-gnome" "poppler" "qbittorrent" "qt6-wayland"
-    "rofi" "sddm" "termdown" "thunar" "thunar-archive-plugin"
-    "thunar-media-tags-plugin" "thunar-volman" "thunderbird"
-    "timeshift" "trash-cli" "tumbler" "ufw" "unzip" "zip"
-    "yazi" "zathura" "zathura-pdf-mupdf" "wget" "xarchiver"
-    "breeze-cursors" "papirus-icon-theme" "ttf-nerd-fonts-symbols"
-    "ttf-nerd-fonts-symbols-common" "ttf-ubuntu-font-family" "ttf-ubuntu-mono-nerd"
-    "man-db" "man-pages" "man-pages-fr" "wev" "gvfs" "gvfs-mtp"
-    "gnome-disk-utility" "sof-firmware"
+    "arch-wiki-docs" "breeze-cursors" "galculator" "gnome-disk-utility" 
+    "gvfs" "gvfs-mtp" "jq" "man-db" "man-pages" "man-pages-fr" "meld" 
+    "mousepad" "nm-connection-editor" "nwg-look" "pacman-contrib" 
+    "papirus-icon-theme" "pavucontrol" "polkit" "polkit-gnome" 
+    "poppler" "qbittorrent" "qt6-wayland" "sddm" "sof-firmware" 
+    "thunderbird" "timeshift" "ttf-nerd-fonts-symbols" 
+    "ttf-nerd-fonts-symbols-common" "ttf-ubuntu-font-family" 
+    "ttf-ubuntu-mono-nerd" "tumbler" "ufw" "unzip" "wev" "wget" 
+    "xarchiver"  "zathura"  "zathura-pdf-mupdf" "zip"     
+)
+
+TERM=(
+    "bat" "btop" "calcurse" "dust" "eza" "micro" "starship" 
+    "termdown" "trash-cli" "vim" "yazi" "zsh" "zsh-autosuggestions" 
+    "zsh-syntax-highlighting"
 )
 
 sudo pacman -S --needed --noconfirm \
-    "${DEV[@]}" "${GAMING[@]}" "${MANGO[@]}" \
-    "${MEDIA[@]}" "${MISC[@]}"   
+    "${GAMING[@]}" "${MANGO[@]}" \
+    "${MEDIA[@]}" "${MISC[@]}" "${TERM[@]}"  
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
