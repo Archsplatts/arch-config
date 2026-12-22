@@ -34,6 +34,7 @@ alias wipe="cliphist wipe && rm -r $HOME/.cache/cliphist/db"
 HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
+setopt HIST_IGNORE_ALL_DUPS
 
 bindkey '^[[3~' delete-char
 bindkey '^[[1;5C' forward-word  
