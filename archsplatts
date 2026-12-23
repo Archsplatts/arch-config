@@ -57,7 +57,7 @@ MEDIA=(
 )
 
 MISC=(
-    "arch-wiki-docs" "breeze-cursors" "gvfs" "gvfs-mtp" 
+    "base-devel" "arch-wiki-docs" "breeze-cursors" "gvfs" "gvfs-mtp" 
     "jq" "man-db" "man-pages" "man-pages-fr" "pacman-contrib" 
     "papirus-icon-theme" "polkit" "polkit-gnome" "poppler" 
     "qt6-wayland" "sddm" "ttf-nerd-fonts-symbols" 
