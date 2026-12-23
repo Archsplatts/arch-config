@@ -1,7 +1,7 @@
 @import "themes/catppuccin-default"
 
 configuration {
-    click-to-exit: false;
+	click-to-exit: false;
     font: "UbuntuNerd Font 13";
 }
 
@@ -22,22 +22,22 @@ element-text { text-color: inherit; }
 inputbar { enabled: false; }
 
 listview {
-    border: 0;
-    columns: 1;
-    lines: 13;
-    padding: 2px 0px 0px;
-    scrollbar: false;
-    spacing: 6px;
+	border: 0; 
+	columns: 1;
+    lines: 14;
+ 	padding: 2px 0px 0px;
+	scrollbar: false;
+    spacing: 6px;    
 }
 
 mainbox { padding: 14px; }
 
 window {
-    background-color: rgba(30,30,46,0.90);
-    border: 3px;
-    border-color: @blue;
-    border-radius: 8px;
-    margin: 0px 0px 0px 8px;
-    transparency: "real";
-    width: 25%;
+	background-color: rgba(30,30,46,0.90);  
+	transparency: "real";
+	border: 3px;
+	border-color: @blue;
+	border-radius: 8px;
+	margin: 0px 0px 0px 8px;	    
+    width: 530;        
 }   
