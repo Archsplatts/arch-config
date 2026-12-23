@@ -31,8 +31,9 @@ sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --s
 sudo pacman -Syyu
 
 APPS=(
-    "discord" "gnome-disk-utility" "lollypop" "mousepad" "mpv" 
-    "qbittorrent" "rhythmbox" "thunderbird" "zathura" "zathura-pdf-mupdf"
+    "discord" "galculator" "gnome-disk-utility" "lollypop" "meld"  
+    "mousepad" "mpv" "nwg-look" "qbittorrent" "rhythmbox" 
+    "thunderbird" "timeshift" "zathura" "zathura-pdf-mupdf"
 )
 
 GAMING=(
@@ -56,12 +57,13 @@ MEDIA=(
 )
 
 MISC=(
-    "arch-wiki-docs" "breeze-cursors" "galculator" "gvfs" "gvfs-mtp" 
-    "jq" "man-db" "man-pages" "man-pages-fr" "meld" "nwg-look" 
-    "pacman-contrib" "papirus-icon-theme" "polkit" "polkit-gnome" 
-    "poppler" "qt6-wayland" "sddm"  "timeshift" "ttf-nerd-fonts-symbols" 
+    "arch-wiki-docs" "breeze-cursors" "gvfs" "gvfs-mtp" 
+    "jq" "man-db" "man-pages" "man-pages-fr" "pacman-contrib" 
+    "papirus-icon-theme" "polkit" "polkit-gnome" "poppler" 
+    "qt6-wayland" "sddm" "ttf-nerd-fonts-symbols" 
     "ttf-nerd-fonts-symbols-common" "ttf-ubuntu-font-family" 
-    "ttf-ubuntu-mono-nerd" "tumbler" "ufw" "unzip" "wev" "wget" "xarchiver" "zip"     
+    "ttf-ubuntu-mono-nerd" "tumbler" "ufw" "unzip" "wev" 
+    "wget" "xarchiver" "zip"     
 )
 
 TERM=(
