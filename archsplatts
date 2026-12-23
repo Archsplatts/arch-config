@@ -110,7 +110,7 @@ sudo cp -r "sddm/catppuccin-mocha-blue" "/usr/share/sddm/themes/"
 sudo cp "sddm/sddm.conf" "/etc/"
 cp "zshrc" "$HOME/.zshrc"
 
-chmod u+x "$HOME/.config/mango/autostart.sh"
+chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 
