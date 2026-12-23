@@ -52,7 +52,7 @@ MANGO=(
 MEDIA=(
     "ffmpegthumbnailer" "flac" "lib32-flac" "gst-libav" "gst-plugins-bad" 
     "gst-plugins-base" "gst-plugins-good" "gst-plugins-ugly" "realtime-privileges"
-    "sof-firmware"
+    "sof-firmware" "webkit2gtk-4.1"
 )
 
 MISC=(
