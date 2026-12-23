@@ -2,7 +2,7 @@
  	"clock": {
 		"locale": "fr_FR.UTF-8",
 		"justify": "center",
-		"format": "<span size='medium'>{0:%H:%M}</span>",
+		"format": "<span size='medium'>{:L%d %b %H:%M}</span>",
 		"tooltip-format": "{calendar}",
 		"tooltip-delay": 0, 
 	          "calendar": {
