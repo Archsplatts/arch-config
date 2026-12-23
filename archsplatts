@@ -37,9 +37,9 @@ APPS=(
 )
 
 GAMING=(
-    "gamemode" "lib32-gamemode" "lib32-mangohud" "lib32-mesa" 
-    "lib32-vulkan-icd-loader" "lib32-vulkan-radeon" "mangohud" "mesa" 
-    "steam" "vulkan-icd-loader" "vulkan-radeon"  
+    "gamemode" "lact" "lib32-gamemode" "lib32-mangohud" 
+    "lib32-mesa" "lib32-vulkan-icd-loader" "lib32-vulkan-radeon" 
+    "mangohud" "mesa" "steam" "vulkan-icd-loader" "vulkan-radeon"  
 )
 
 MANGO=(
