@@ -82,10 +82,9 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}II.Activation des services${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo ufw enable
-sudo systemctl enable --now ufw.service
-sudo systemctl enable --now lactd.service
+sudo systemctl enable --now lactd.service reflector.timer
 sudo systemctl enable sddm
+sudo ufw enable
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Copie des dotfiles${NC}"
