@@ -31,8 +31,8 @@ sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --s
 sudo pacman -Syyu
 
 APPS=(
-    "discord" "galculator" "gnome-disk-utility" "lollypop" "meld"  
-    "mousepad" "mpv" "nwg-look" "qbittorrent" "rhythmbox" 
+    "discord" "galculator" "gnome-disk-utility" "lollypop" 
+    "meld" "mousepad" "mpv" "qbittorrent" "rhythmbox" 
     "thunderbird" "timeshift" "zathura" "zathura-pdf-mupdf"
 )
 
@@ -43,33 +43,35 @@ GAMING=(
 )
 
 MANGO=(
-    "cliphist" "flameshot" "foot" "gammastep" "grim" "hyprpicker" 
-    "mako" "mangowm" "nm-connection-editor" "pavucontrol" "rofi" 
-    "swaybg" "swayidle" "swaylock" "slurp" "thunar" "thunar-archive-plugin" 
-    "thunar-volman"  "wl-clip-persist" "wl-clipboard" "waybar" 
-    "xdg-desktop-portal-gtk" "xdg-desktop-portal-wlr" "xorg-xwayland"
+    "cliphist" "flameshot" "foot" "gammastep" "grim" "mako" 
+    "mangowm" "nm-connection-editor" "nwg-look" "pavucontrol" 
+    "rofi" "swaybg" "swayidle" "swaylock" "slurp" "thunar" 
+    "thunar-archive-plugin" "thunar-volman" "wl-clip-persist" 
+    "wl-clipboard" "waybar" "xdg-desktop-portal-gtk" 
+    "xdg-desktop-portal-wlr" "xorg-xwayland"
 )
 
 MEDIA=(
-    "ffmpegthumbnailer" "flac" "lib32-flac" "gst-libav" "gst-plugins-bad" 
-    "gst-plugins-base" "gst-plugins-good" "gst-plugins-ugly" "realtime-privileges"
-    "sof-firmware" "webkit2gtk-4.1"
+    "ffmpegthumbnailer" "flac" "lib32-flac" "gst-libav" 
+    "gst-plugins-bad" "gst-plugins-base" "gst-plugins-good" 
+    "gst-plugins-ugly" "realtime-privileges" "sof-firmware" 
+    "webkit2gtk-4.1"
 )
 
 MISC=(
-    "base-devel" "arch-wiki-docs" "breeze-cursors" "gvfs" "gvfs-mtp" 
-    "jq" "man-db" "man-pages" "man-pages-fr" "pacman-contrib" 
-    "papirus-icon-theme" "polkit" "polkit-gnome" "poppler" 
-    "qt6-wayland" "sddm" "ttf-nerd-fonts-symbols" 
-    "ttf-nerd-fonts-symbols-common" "ttf-ubuntu-font-family" 
-    "ttf-ubuntu-mono-nerd" "tumbler" "ufw" "unzip" "wev" 
-    "wget" "xarchiver" "zip"     
+    "base-devel" "arch-wiki-docs" "breeze-cursors" "gvfs" 
+    "gvfs-mtp" "man-db" "man-pages" "man-pages-fr" 
+    "pacman-contrib" "papirus-icon-theme" "polkit" 
+    "polkit-gnome" "poppler" "qt6-wayland" "sddm" 
+    "ttf-nerd-fonts-symbols" "ttf-nerd-fonts-symbols-common" 
+    "ttf-ubuntu-font-family" "ttf-ubuntu-mono-nerd" "tumbler" 
+    "ufw" "unzip" "wget" "xarchiver" "zip"     
 )
 
 TERM=(
-    "bat" "btop" "calcurse" "dust" "eza" "fastfetch" "micro" "starship" 
-    "termdown" "trash-cli" "vim" "yazi" "zsh" "zsh-autosuggestions" 
-    "zsh-syntax-highlighting"
+    "bat" "btop" "calcurse" "dust" "eza" "fastfetch" "jq" 
+    "micro" "starship" "termdown" "trash-cli" "vim" "wev" 
+    "yazi" "zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
 )
 
 sudo pacman -S --needed --noconfirm \
