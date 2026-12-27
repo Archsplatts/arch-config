@@ -1,3 +1,7 @@
+# /etc/fstab
+default,noatime (/ & /boot)
+sudo systemctl daemon-reload
+  
 # /etc/xdg/reflector/reflector.conf
 
 --save /etc/pacman.d/mirrorlist
