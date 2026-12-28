@@ -1,2 +1,15 @@
 #!/bin/bash
-foot bash -c "sudo pacman -Syu; pkill -SIGRTMIN+1 waybar; echo; echo 'Appuyer sur une touche pour quitter...'; read -sn1"
+
+JAUNE='\033[1;33m'
+NC='\033[0m'
+VERT='\033[1;32m'
+
+echo -e "${JAUNE}=== Recherche de mises à jour ===${NC}\n"
+
+sudo pacman -Syu
+pkill -SIGRTMIN+1 waybar 
+echo
+
+echo -e "${VERT}>>>Appuyer sur une touche pour quitter...${NC}\n" 
+read -sn1
+echo
