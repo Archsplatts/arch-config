@@ -16,15 +16,13 @@ echo -e "${VERT}                              ██                         ${N
 echo -e "${VERT}                              ▀                          ${NC}"
 
 echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts!${NC}\n"
-echo -e "${JAUNE}(Veuillez activer le dépôt multilib avant de commencer)${NC}\n"
+echo -e "${JAUNE}(Activer le dépôt multilib avant de commencer)${NC}\n"
 
 if [ -t 0 ]; then
     read -p "Appuyez sur Entrée pour continuer... ";echo
 fi   
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}I.Installation des paquets${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Installation des paquets...${NC}\n"
 
 sudo pacman -S --needed --noconfirm reflector
 sudo reflector --country France,Germany --latest 5 --age 12 --protocol https --sort rate --save /etc/pacman.d/mirrorlist --verbose
@@ -80,17 +78,13 @@ sudo pacman -S --needed --noconfirm \
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement";echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}II.Activation des services${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Activation des services...${NC}\n"
 
 sudo systemctl enable --now lactd.service reflector.timer
 sudo systemctl enable sddm
 sudo ufw enable;echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}III.Copie des dotfiles${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Copie des dotfiles...${NC}\n"
 
 mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
@@ -118,9 +112,7 @@ chmod u+x "$HOME/.scripts"/*
 
 xdg-user-dirs-update;echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}IV.Catppuccin papirus folders${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Catppuccin papirus folders...${NC}\n"
 
 git clone https://github.com/catppuccin/papirus-folders.git
 cd papirus-folders
@@ -131,8 +123,6 @@ chmod u+x "$HOME/.scripts/papirus-folders"
 cd "$HOME"
 rm -rf "$HOME/arch-config";echo
 
-echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
-echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
-echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
+echo -e "${VERT}>>> Installation terminée avec succès!${NC}\n"
 
-echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
+echo -e "${JAUNE}  Redémarrer votre système pour appliquer tous les changements.${NC}\n"
