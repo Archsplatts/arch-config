@@ -15,11 +15,11 @@ echo -e "${VERT}▄▀█▄██▄█▀  ▄▀███▄▄██ ██�
 echo -e "${VERT}                              ██                         ${NC}"
 echo -e "${VERT}                              ▀                          ${NC}"
 
-echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts!${NC}\n"
+echo -e "${VERT}=== Bienvenue dans le script de configuration Arch Linux ===!${NC}\n"
 echo -e "${JAUNE}(Activer le dépôt multilib avant de commencer)${NC}\n"
 
 if [ -t 0 ]; then
-    read -p "Appuyer sur Entrée pour continuer... ";echo
+    read -p "Appuyer sur Entrée pour continuer...";echo
 fi   
 
 echo -e "${JAUNE}>>> Installation des paquets...${NC}\n"
@@ -125,4 +125,12 @@ rm -rf "$HOME/arch-config";echo
 
 echo -e "${VERT}>>> Installation terminée avec succès!${NC}\n"
 
-echo -e "${JAUNE}  Redémarrer le système pour appliquer tous les changements.${NC}\n"
+echo -e "${JAUNE}Voulez-vous redémarrer le PC pour appliquer les changements? (o/n)${NC}\n"
+read -sn1 touche
+
+if [[ "$touche" =~ ^[oOyY]$ ]]; then
+    echo "Redémarrage..."
+    sudo reboot
+else
+    echo "Redémarrage annulé."
+fi
