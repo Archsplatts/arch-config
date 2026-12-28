@@ -5,7 +5,6 @@ NC='\033[0m'
 VERT='\033[1;32m'
 
 echo -e "${JAUNE}=== Recherche de mises à jour ===${NC}\n"
-
 sudo pacman -Syu
 pkill -SIGRTMIN+1 waybar 
 echo
