@@ -78,8 +78,7 @@ sudo pacman -S --needed --noconfirm \
     "${APPS[@]}" "${GAMING[@]}" "${MANGO[@]}" \
     "${MEDIA[@]}" "${MISC[@]}" "${TERM[@]}"  
 
-chsh -s /bin/zsh || echo "Changez le shell manuellement"
-echo
+chsh -s /bin/zsh || echo "Changez le shell manuellement";echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}II.Activation des services${NC}"
@@ -87,8 +86,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 sudo systemctl enable --now lactd.service reflector.timer
 sudo systemctl enable sddm
-sudo ufw enable
-echo
+sudo ufw enable;echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Copie des dotfiles${NC}"
@@ -118,8 +116,7 @@ chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 
-xdg-user-dirs-update
-echo
+xdg-user-dirs-update;echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}IV.Catppuccin papirus folders${NC}"
@@ -132,12 +129,10 @@ chmod u+x "$HOME/.scripts/papirus-folders"
 "$HOME/.scripts/papirus-folders" -C cat-mocha-blue
 
 cd "$HOME"
-rm -rf "$HOME/arch-config"
-echo
+rm -rf "$HOME/arch-config";echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
 echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
 echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
 
 echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
-echo
