@@ -21,6 +21,6 @@ paccache -rvk3
 paccache -ruk0
 echo
 
-echo -e "${VERT}=== Terminé, appuyer sur une touche pour quitter ===${NC}"
+echo -e "${VERT}=== Terminé, appuyer sur une touche pour quitter ===${NC}\n"
 read -sn1
 echo
