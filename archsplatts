@@ -19,7 +19,7 @@ echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts!${NC}\n"
 echo -e "${JAUNE}(Activer le dépôt multilib avant de commencer)${NC}\n"
 
 if [ -t 0 ]; then
-    read -p "Appuyez sur Entrée pour continuer... ";echo
+    read -p "Appuyer sur Entrée pour continuer... ";echo
 fi   
 
 echo -e "${JAUNE}>>> Installation des paquets...${NC}\n"
