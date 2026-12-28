@@ -24,3 +24,9 @@ cd yay
 makepkg -si
 
 yay -Y --save --answerdiff None --answerclean None
+
+# Fonds d'écran
+https://github.com/orangci/walls-catppuccin-mocha
+
+# Thème GTK Catppuccin mocha
+https://www.gnome-look.org/p/1996672
