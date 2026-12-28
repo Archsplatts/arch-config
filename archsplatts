@@ -125,4 +125,4 @@ rm -rf "$HOME/arch-config";echo
 
 echo -e "${VERT}>>> Installation terminée avec succès!${NC}\n"
 
-echo -e "${JAUNE}  Redémarrer votre système pour appliquer tous les changements.${NC}\n"
+echo -e "${JAUNE}  Redémarrer le système pour appliquer tous les changements.${NC}\n"
