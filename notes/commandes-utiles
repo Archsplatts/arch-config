@@ -7,9 +7,6 @@ ip link show
 ## 󰓓  
 gamemoderun MANGOHUD=1 %command%
 
-# Lister les services actifs
-systemctl list-unit-files --state=enabled
-
 # Limiter la taille des logs à 100M
 sudo journalctl --vacuum-size=100M   
 
