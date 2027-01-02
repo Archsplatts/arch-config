@@ -2,7 +2,7 @@
 
 WALLPAPER_DIR="$HOME/Images/Wallpapers/"
 IMAGE_PICKER_CONFIG="$HOME/.config/rofi/wallpaper-menu.rasi"
-WALLPAPER_FILES=$(find "$WALLPAPER_DIR" -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" \))
+WALLPAPER_FILES=$(find "$WALLPAPER_DIR" -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" \) | sort)   
 ROFI_MENU=""
 
 # Récupérer le PID de l'ancien processus swaybg
